@@ -4,6 +4,12 @@ An end-to-end deep learning and computer vision application that recognizes isol
 
 The project was developed across nine engineering phases, progressing from NumPy image fundamentals and machine learning baselines to CNN models, OpenCV preprocessing, automated testing, and a Streamlit web application.
 
+## 🚀 Live Demo
+
+**Live Application:** [Try Handwritten Character Recognition](https://srajankundar18-handwritten-character-recognition-app-scefim.streamlit.app/)
+
+**GitHub Repository:** [View Source Code](https://github.com/srajankundar18/handwritten-character-recognition)
+
 ## Features
 
 - **EMNIST Balanced:** Recognizes 47 classes: digits 0–9, uppercase A–Z, and 11 lowercase letters.
@@ -119,15 +125,14 @@ python -m src.train --dataset mnist --epochs 15 --batch-size 128
 
 ## Deployment
 
-The application is prepared for deployment using Streamlit Community Cloud.
+The application is successfully deployed using **Streamlit Community Cloud**.
 
-1. Push the project repository to GitHub.
-2. Open [Streamlit Community Cloud](https://share.streamlit.io/).
-3. Connect the GitHub repository.
-4. Select `app.py` as the main application file.
-5. Allow Streamlit Cloud to install the dependencies from `requirements.txt` and system packages from `packages.txt`.
+- **Live Application:** [Open Handwritten Character Recognition](https://srajankundar18-handwritten-character-recognition-app-scefim.streamlit.app/)
+- **Platform:** Streamlit Community Cloud
+- **Source Code:** GitHub
+- **Main Application File:** `app.py`
 
-The deployment configuration is prepared, but cloud deployment must still be performed and tested.
+The application is publicly accessible and supports handwritten character recognition through image uploads and an interactive drawing canvas.
 
 ## Future Improvements
 
