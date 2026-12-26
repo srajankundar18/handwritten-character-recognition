@@ -1,0 +1,15 @@
+# Core numerical & data libraries
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+requests>=2.31.0
+
+# Image processing
+opencv-python>=4.9.0
+
+# Deep learning
+tensorflow>=2.21.0
+
+# Web application
+streamlit>=1.35.0
+streamlit-drawable-canvas-fix>=0.9.3

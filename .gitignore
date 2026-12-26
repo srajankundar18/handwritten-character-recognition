@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Datasets (keep sample images)
+dataset/*
+!dataset/samples/
+!dataset/samples/**
+
+# Models (keep production models)
+models/*.h5
+models/*.keras
+models/*.pb
+!models/emnist_cnn.keras
+!models/mnist_cnn.keras
+
+# Training logs and temporary artifacts
+*.log
+logs/
+tensorboard/
+checkpoints/
+temp/
+tmp/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/cache/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
